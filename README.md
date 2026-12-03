@@ -162,3 +162,7 @@ python workflow.py "رابط منشور إكس أو نص الخبر"
 - A larger evaluation per label.
 - Publishing it in a WhatsApp bot.
 - Reverse search for images uploaded from WhatsApp, which need a public link.
+
+## Acknowledgment
+
+Built as the final project of the **Advanced Agentic AI Systems Engineering** bootcamp by [SDAIA Academy](https://github.com/SDAIAAcademy).
