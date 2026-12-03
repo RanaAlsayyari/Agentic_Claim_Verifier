@@ -1,0 +1,4 @@
+openai>=2.0
+requests
+flask
+pandas
